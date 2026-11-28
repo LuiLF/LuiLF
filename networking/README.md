@@ -26,7 +26,7 @@ Estudos, projetos e laboratórios sobre redes de computadores, protocolos de com
   <img src="../assets/networking/connected-projects.svg?v=6" alt="01 // CONNECTED PROJECTS"><img src="../assets/networking/red-line-static.svg" alt="" width="100%">
 </div>
 
-### [IT-Ops-Toolkit — Network](https://github.com/LuiLF/IT-Ops-Toolkit/tree/main/network)
+### [IT-Ops-Toolkit](https://github.com/LuiLF/IT-Ops-Toolkit/tree/main/network)
 
 Ferramenta desenvolvida em PowerShell para automatizar o diagnóstico e troubleshooting de redes em ambientes Windows, com interpretação dos resultados, correções mediante autorização, tratamento de erros e geração de relatórios.
 
