@@ -1,4 +1,3 @@
-
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/profile/banner-wired-mobile.svg">
@@ -10,11 +9,13 @@
 
 Sou formado em **Análise e Desenvolvimento de Sistemas**, com formação complementar pelo **Google Cybersecurity Professional Certificate** e estudos em **análise de vulnerabilidades e operações de segurança**.
 
-Aprofundo meus conhecimentos por meio de laboratórios e exercícios práticos com **Linux, redes e ferramentas de segurança**, buscando compreender tanto o funcionamento dos sistemas quanto sua administração e proteção.
+Aprofundo meus conhecimentos por meio de projetos, laboratórios e exercícios práticos com **Linux, redes, automação e ferramentas de segurança**, buscando compreender tanto o funcionamento dos sistemas quanto sua administração e proteção.
 
 Neste GitHub, documento **procedimentos, testes, resultados e aprendizados**, construindo um registro organizado da minha evolução técnica.
 
 ### Áreas técnicas
+
+Selecione uma das áreas abaixo para explorar os projetos e laboratórios.
 
 <p align="left">
   <a href="./linux/README.md"><img src="assets/profile/linux-card.svg?v=2" alt="Linux e Infraestrutura" width="31%" align="top"></a>&nbsp;
@@ -24,9 +25,9 @@ Neste GitHub, documento **procedimentos, testes, resultados e aprendizados**, co
 
 ### Projetos e laboratórios
 
-Atualmente, estou organizando meus estudos e projetos práticos, começando por **Linux e administração de sistemas**.
+Desenvolvo projetos práticos voltados à **infraestrutura de TI, diagnóstico de redes, automação e segurança da informação**, complementados por laboratórios e desafios técnicos.
 
-Os projetos serão documentados com objetivos, procedimentos, evidências e resultados.
+Os projetos são acompanhados de documentação, procedimentos, evidências, resultados e limitações, com foco na aplicação prática dos conhecimentos adquiridos.
 
 ---
 
