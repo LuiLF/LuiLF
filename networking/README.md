@@ -16,15 +16,23 @@
 
 # NETWORKING
 
-Estudos e laboratórios sobre redes de computadores, protocolos de comunicação, conectividade e análise de tráfego.
+Estudos, projetos e laboratórios sobre redes de computadores, protocolos de comunicação, diagnóstico de conectividade, troubleshooting e automação de operações de rede.
 
-`TCP/IP` · `DNS` · `FIREWALL` · `NETWORK ANALYSIS`
+`TCP/IP` · `DNS` · `DHCP` · `ICMP` · `FIREWALL` · `TROUBLESHOOTING`
 
 ---
 
 <div align="left">
   <img src="../assets/networking/connected-projects.svg?v=6" alt="01 // CONNECTED PROJECTS"><img src="../assets/networking/red-line-static.svg" alt="" width="100%">
 </div>
+
+### [IT-Ops-Toolkit — Network](https://github.com/LuiLF/IT-Ops-Toolkit/tree/main/network)
+
+Ferramenta desenvolvida em PowerShell para automatizar o diagnóstico e troubleshooting de redes em ambientes Windows, com interpretação dos resultados, correções mediante autorização, tratamento de erros e geração de relatórios.
+
+**Conceitos aplicados:** TCP/IP, ICMP, DNS, DHCP, ARP, roteamento IPv4, automação e testes automatizados com Pester.
+
+---
 
 ### [Riot Offline Toggle](https://github.com/LuiLF/riot-offline-toggle)
 
