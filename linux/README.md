@@ -7,7 +7,13 @@
 <br>
 
 <div align="left">
-  <img src="../assets/linux/navi-boot.svg" alt="NAVI // SYSTEM INITIALIZATION" width="100%">
+  <picture>
+    <source media="(max-width: 600px)"
+            srcset="../assets/linux/navi-boot-mobile.svg">
+    <img src="../assets/linux/navi-boot.svg"
+         alt="NAVI // SYSTEM INITIALIZATION"
+         width="100%">
+  </picture>
 </div>
 
 # LINUX & INFRAESTRUTURA
@@ -19,7 +25,13 @@ Estudos, projetos e laboratórios sobre administração de sistemas, gerenciamen
 ---
 
 <div align="left">
-  <img src="../assets/linux/system-projects.svg" alt="01 // SYSTEM PROJECTS" width="100%">
+  <picture>
+    <source media="(max-width: 600px)"
+            srcset="../assets/linux/system-projects-mobile.svg">
+    <img src="../assets/linux/system-projects.svg"
+         alt="01 // SYSTEM PROJECTS"
+         width="100%">
+  </picture>
 </div>
 
 ### [IT-Ops-Toolkit](https://github.com/LuiLF/IT-Ops-Toolkit/tree/main/system)
