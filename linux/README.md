@@ -43,3 +43,21 @@ Estudos, projetos e laboratórios sobre administração de sistemas, gerenciamen
 Ferramenta desenvolvida em PowerShell para automatizar o inventário e o diagnóstico de sistemas Windows, com análise de desempenho, processos, serviços e eventos, correlação de resultados, recomendações contextualizadas e geração de relatórios.
 
 **Conceitos aplicados:** CIM/WMI, administração de sistemas, análise de desempenho, gerenciamento de processos e serviços, Windows Event Log, automação e testes automatizados com Pester.
+
+---
+
+<div align="left">
+  <picture>
+    <source media="(max-width: 600px)"
+            srcset="../assets/linux/studies-labs-mobile.svg">
+    <img src="../assets/linux/studies-labs.svg"
+         alt="02 // STUDIES &amp; LABS"
+         width="100%">
+  </picture>
+</div>
+
+### [OverTheWire — Bandit](https://github.com/LuiLF/overthewire/tree/main/bandit)
+
+Laboratório prático de fundamentos Linux, com documentação dos desafios, comandos utilizados, raciocínio e aprendizados ao longo dos níveis.
+
+**Conceitos estudados:** Linux, terminal, SSH, sistema de arquivos, manipulação de arquivos e permissões.
