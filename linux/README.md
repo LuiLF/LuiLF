@@ -1,10 +1,14 @@
-\<p align="center">   \<picture>     \<source media="(max-width: 600px)"             srcset="../assets/linux/wired-banner-mobile.png">     \<img src="../assets/linux/wired-banner.png"          alt="Wired — Linux & Infraestrutura"          width="100%">   \</picture> \</p>
+<p align="center">
+  <img src="../assets/linux/wired-banner.png"
+       alt="Wired — Linux &amp; Infraestrutura"
+       width="100%">
+</p>
 
-\<br>
+<br>
 
-\<div align="left">
-&#x20; \<img src="../assets/linux/protocol-06.svg" alt="PROTOCOL 06 // SYSTEM ONLINE">\<img src="../assets/linux/green-line-animated.svg" alt="" width="100%">
-\</div>
+<div align="left">
+  <img src="../assets/linux/navi-boot.svg" alt="NAVI // SYSTEM INITIALIZATION" width="100%">
+</div>
 
 # LINUX & INFRAESTRUTURA
 
@@ -14,9 +18,9 @@ Estudos, projetos e laboratórios sobre administração de sistemas, gerenciamen
 
 ---
 
-\<div align="left">
-&#x20; \<img src="../assets/linux/system-projects.svg" alt="01 // SYSTEM PROJECTS">\<img src="../assets/linux/green-line-static.svg" alt="" width="100%">
-\</div>
+<div align="left">
+  <img src="../assets/linux/system-projects.svg" alt="01 // SYSTEM PROJECTS" width="100%">
+</div>
 
 ### [IT-Ops-Toolkit](https://github.com/LuiLF/IT-Ops-Toolkit/tree/main/system)
 
