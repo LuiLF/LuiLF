@@ -42,5 +42,5 @@
     </g>
   </g>
   <rect x="124" y="94" width="876" height="2" fill="#386047" fill-opacity=".42"/>
-  <rect x="124" y="94" width="876" height="2" fill="#6A9776"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;.275;.41875;1" values="0;0;876;876"/></rect>
+  <rect x="124" y="94" width="876" height="2" fill="#92BE9A"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;.275;.41875;1" values="0;0;876;876"/></rect>
 </svg>
