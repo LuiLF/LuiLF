@@ -1,7 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LuiLF/LuiLF/main/assets/linux/wired-banner.png?v=3"
-       alt="Wired — Linux &amp; Infraestrutura"
-       width="100%">
+  <picture>
+    <source media="(max-width: 600px)"
+            srcset="../assets/linux/wired-banner-mobile.png">
+    <img src="https://raw.githubusercontent.com/LuiLF/LuiLF/main/assets/linux/wired-banner.png?v=3"
+         alt="Wired — Linux & Infraestrutura"
+         width="100%">
+  </picture>
 </p>
 
 <br>
