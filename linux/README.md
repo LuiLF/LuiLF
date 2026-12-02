@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="../assets/linux/wired-banner.png"
-       alt="Wired — Linux &amp; Infraestrutura"
-       width="100%">
+  <img src="../assets/linux/wired-banner.png?v=2"
+     alt="Wired — Linux & Infraestrutura"
+     width="100%">
 </p>
 
 <br>
