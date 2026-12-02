@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-labelledby="title description">
+  <title id="title">NAVI // System initialization</title>
+  <desc id="description">Copland OS-inspired green emblem and simulated Linux terminal boot sequence. The command is a real systemd command; the status and progress animation are decorative.</desc>
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="symbol">
+      <circle cx="50" cy="45" r="35" fill="#386047" fill-opacity=".16" stroke="#386047" stroke-width="7"/>
+      <circle cx="50" cy="45" r="29" fill="none" stroke="#6A9776" stroke-opacity=".23" stroke-width="3"/>
+      <path d="M44 66 A22 22 0 1 1 56 66 V81 Q56 96 72 84 M44 66 V81 Q44 96 28 84" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="50" cy="45" r="14" fill="#20372B" stroke="#386047" stroke-width="3"/>
+      <circle cx="50" cy="45" r="10" fill="currentColor"/>
+      <path d="M26 25 C14 32 6 40 6 45 C6 50 14 59 26 66 M74 25 C86 32 94 40 94 45 C94 50 86 59 74 66" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+      <g fill="#B6CDB1"><circle cx="50" cy="12" r="3.6"/><circle cx="13" cy="72" r="3.6"/><circle cx="87" cy="72" r="3.6"/></g>
+    </g>
+    <clipPath id="typing"><rect x="148" y="47" width="503.5" height="30"><animate attributeName="width" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000000;0.06250000;0.06730769;0.07211538;0.07692308;0.08173077;0.08653846;0.09134615;0.09615385;0.10096154;0.10576923;0.11057692;0.11538462;0.12019231;0.12500000;0.12980769;0.13461538;0.13942308;0.14423077;0.14903846;0.15384615;0.15865385;0.16346154;0.16826923;0.17307692;0.17788462;0.18269231;0.18750000;0.19230769;0.19711538;0.20192308;0.20673077;0.21153846;0.21634615;0.22115385;0.22596154;0.23076923;0.23557692;0.24038462;0.24519231;1.00000000" values="0.00;0.00;13.25;26.50;39.75;53.00;66.25;79.50;92.75;106.00;119.25;132.50;145.75;159.00;172.25;185.50;198.75;212.00;225.25;238.50;251.75;265.00;278.25;291.50;304.75;318.00;331.25;344.50;357.75;371.00;384.25;397.50;410.75;424.00;437.25;450.50;463.75;477.00;490.25;503.50;503.50"/></rect></clipPath>
+  </defs>
+  <g transform="translate(6 4) scale(.94)">
+    <g opacity="1" color="#92BE9A">
+      <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;.275;.31;.345;.38;.41875;1" values=".35;.35;.88;.42;.85;1;1"/>
+      <use href="#symbol" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#symbol"/>
+      <g opacity=".65" filter="url(#glow)">
+        <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;.275;.31;.345;.38;.41875;1" values="0;0;.55;.12;.55;.65;.65"/>
+        <use href="#symbol" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#symbol"/>
+      </g>
+    </g>
+  </g>
+  <g font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace">
+    <g font-size="28" font-weight="bold" letter-spacing="1.1">
+      <text x="124" y="35" fill="#6A9776" opacity="0">NAVI // UNINITIALIZED<animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.275;1" values="1;0;0"/></text>
+      <text x="124" y="35" fill="#6A9776" opacity="0">NAVI // INITIALIZING<animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.275;.41875;1" values="0;1;0;0"/></text>
+      <text x="124" y="35" fill="#92BE9A">NAVI // INITIALIZED<animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.41875;1" values="0;1;1"/></text>
+    </g>
+    <text x="124" y="69" font-size="22" fill="#6A9776">$</text>
+    <text x="148" y="69" font-size="22" textLength="503.5" lengthAdjust="spacingAndGlyphs" fill="#92BE9A" clip-path="url(#typing)">sudo systemctl start multi-user.target</text>
+    <g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.275;1" values="1;0;0"/>
+      <g><animateTransform attributeName="transform" type="translate" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.00000000;0.06250000;0.06730769;0.07211538;0.07692308;0.08173077;0.08653846;0.09134615;0.09615385;0.10096154;0.10576923;0.11057692;0.11538462;0.12019231;0.12500000;0.12980769;0.13461538;0.13942308;0.14423077;0.14903846;0.15384615;0.15865385;0.16346154;0.16826923;0.17307692;0.17788462;0.18269231;0.18750000;0.19230769;0.19711538;0.20192308;0.20673077;0.21153846;0.21634615;0.22115385;0.22596154;0.23076923;0.23557692;0.24038462;0.24519231;1.00000000" values="0.00 0;0.00 0;13.25 0;26.50 0;39.75 0;53.00 0;66.25 0;79.50 0;92.75 0;106.00 0;119.25 0;132.50 0;145.75 0;159.00 0;172.25 0;185.50 0;198.75 0;212.00 0;225.25 0;238.50 0;251.75 0;265.00 0;278.25 0;291.50 0;304.75 0;318.00 0;331.25 0;344.50 0;357.75 0;371.00 0;384.25 0;397.50 0;410.75 0;424.00 0;437.25 0;450.50 0;463.75 0;477.00 0;490.25 0;503.50 0;503.50 0"/>
+        <rect x="148" y="50" width="11" height="21" fill="#92BE9A"><animate attributeName="opacity" dur="1s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.5;1" values="1;0;0"/></rect>
+      </g>
+    </g>
+  </g>
+  <rect x="124" y="94" width="876" height="2" fill="#386047" fill-opacity=".42"/>
+  <rect x="124" y="94" width="876" height="2" fill="#6A9776"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;.275;.41875;1" values="0;0;876;876"/></rect>
+</svg>
