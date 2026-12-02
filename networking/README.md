@@ -11,7 +11,12 @@
 <br>
 
 <div align="left">
-  <img src="../assets/networking/protocol-07.svg?v=6" alt="PROTOCOL 07 // CONNECTION ESTABLISHED"><img src="../assets/networking/red-line-animated.svg" alt="" width="100%">
+  <picture>
+    <source media="(max-width: 600px)"
+            srcset="../assets/networking/protocol-07-mobile.svg">
+    <img src="../assets/networking/protocol-07.svg?v=6"
+         alt="PROTOCOL 07 // CONNECTION ESTABLISHED">
+  </picture><img src="../assets/networking/red-line-animated.svg" alt="" width="100%">
 </div>
 
 # NETWORKING
@@ -23,7 +28,12 @@ Estudos, projetos e laboratórios sobre redes de computadores, protocolos de com
 ---
 
 <div align="left">
-  <img src="../assets/networking/connected-projects.svg?v=6" alt="01 // CONNECTED PROJECTS"><img src="../assets/networking/red-line-static.svg" alt="" width="100%">
+  <picture>
+    <source media="(max-width: 600px)"
+            srcset="../assets/networking/connected-projects-mobile.svg">
+    <img src="../assets/networking/connected-projects.svg?v=6"
+         alt="01 // CONNECTED PROJECTS">
+  </picture><img src="../assets/networking/red-line-static.svg" alt="" width="100%">
 </div>
 
 ### [IT-Ops-Toolkit](https://github.com/LuiLF/IT-Ops-Toolkit/tree/main/network)
