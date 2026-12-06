@@ -22,9 +22,9 @@
 
 # LINUX & INFRAESTRUTURA
 
-Estudos, projetos e laboratórios sobre administração de sistemas, gerenciamento de recursos, diagnóstico de desempenho, troubleshooting e automação de operações de infraestrutura.
+Estudos, projetos e laboratórios sobre administração de sistemas, gerenciamento de recursos, controle de acesso, diagnóstico de desempenho, troubleshooting e automação de operações de infraestrutura.
 
-`LINUX` · `WINDOWS` · `POWERSHELL` · `SYSTEM ADMINISTRATION` · `AUTOMATION`
+`LINUX` · `WINDOWS` · `POWERSHELL` · `BASH` · `SYSTEM ADMINISTRATION` · `ACCESS CONTROL` · `AUTOMATION`
 
 ---
 
@@ -43,6 +43,12 @@ Estudos, projetos e laboratórios sobre administração de sistemas, gerenciamen
 Ferramenta desenvolvida em PowerShell para automatizar o inventário e o diagnóstico de sistemas Windows, com análise de desempenho, processos, serviços e eventos, correlação de resultados, recomendações contextualizadas e geração de relatórios.
 
 **Conceitos aplicados:** CIM/WMI, administração de sistemas, análise de desempenho, gerenciamento de processos e serviços, Windows Event Log, automação e testes automatizados com Pester.
+
+### [Linux-Access-Auditor](https://github.com/LuiLF/Linux-Access-Auditor)
+
+Ferramenta desenvolvida em Bash para inventário de usuários e grupos locais, identificação de grupos sensíveis e auditoria de permissões de arquivos e diretórios, com alertas de permissões potencialmente excessivas e tratamento de falhas.
+
+**Conceitos aplicados:** administração Linux, UID e GID, controle de acesso, permissões octais e simbólicas, manipulação de arquivos e strings, automação em Bash e testes funcionais.
 
 ---
 
