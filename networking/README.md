@@ -48,4 +48,20 @@ Ferramenta desenvolvida em PowerShell para automatizar o diagnóstico e troubles
 
 Ferramenta de automação desenvolvida em Batch Script para ativar e desativar o bloqueio de conexões dos serviços sociais da Riot Games por meio de regras do Firewall do Windows.
 
+---
+<div align="left">
+  <picture>
+    <source media="(max-width: 600px)"
+            srcset="../assets/networking/studies-labs-mobile.svg">
+    <img src="../assets/networking/studies-labs.svg"
+         alt="02 // STUDIES &amp; LABS">
+  </picture><img src="../assets/networking/red-line-static.svg" alt="" width="100%">
+</div>
+
+### [Network Infrastructure Lab](https://github.com/LuiLF/Network-Infrastructure-Lab)
+
+Laboratório prático de infraestrutura de redes utilizando Cisco Packet Tracer, com construção gradual de topologias, configuração manual de dispositivos, simulação de falhas e documentação dos conhecimentos adquiridos.
+
+**Conceitos estudados:** IPv4, sub-redes, conectividade local e troubleshooting.
+
 **Conceitos aplicados:** TCP/IP, DNS, regras de firewall e automação no Windows.
