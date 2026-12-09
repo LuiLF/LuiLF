@@ -7,8 +7,6 @@
 
 ### Sobre mim
 
-Sou formado em **Análise e Desenvolvimento de Sistemas**, com formação complementar pelo **Google Cybersecurity Professional Certificate** e estudos em **análise de vulnerabilidades e operações de segurança**.
-
 Aprofundo meus conhecimentos por meio de projetos, laboratórios e exercícios práticos com **Linux, redes, automação e ferramentas de segurança**, buscando compreender tanto o funcionamento dos sistemas quanto sua administração e proteção.
 
 Neste GitHub, documento **procedimentos, testes, resultados e aprendizados**, construindo um registro organizado da minha evolução técnica.
