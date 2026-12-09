@@ -1,12 +1,17 @@
-<svg width="420" height="22" viewBox="0 0 420 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <text
-    x="0"
-    y="16"
-    fill="#D95656"
-    font-family="'Courier New', Courier, monospace"
-    font-size="16"
-    font-weight="700"
-    letter-spacing="0.08em">
-    02 // STUDIES &amp; LABS
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="480"
+     height="36"
+     viewBox="0 0 480 36"
+     role="img"
+     aria-label="02 // STUDIES &amp; LABS">
+
+  <rect x="0" y="2" width="4" height="32" fill="#9E0000"/>
+
+  <text x="19" y="33"
+        font-family="Consolas, Menlo, monospace"
+        font-size="28"
+        font-weight="bold"
+        letter-spacing="1.1"
+        fill="#9E0000">02 // STUDIES &amp; LABS</text>
+
 </svg>
