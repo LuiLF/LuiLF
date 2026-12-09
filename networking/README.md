@@ -53,8 +53,8 @@ Ferramenta de automação desenvolvida em Batch Script para ativar e desativar o
 <div align="left">
   <picture>
     <source media="(max-width: 600px)"
-            srcset="../assets/networking/studies-labs-mobile.svg">
-    <img src="../assets/networking/studies-labs.svg"
+            srcset="../assets/networking/studies-labs-mobile.svg?v=2">
+    <img src="../assets/networking/studies-labs.svg?v=2"
          alt="02 // STUDIES &amp; LABS">
   </picture><img src="../assets/networking/red-line-static.svg" alt="" width="100%">
 </div>
